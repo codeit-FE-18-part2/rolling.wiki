@@ -1,32 +1,23 @@
+## 설정
+
+### Prettier
+
+- VSCode 확장 프로그램 'Prettier'를 설치하고, VSCode의 기본 formatter를 'Prettier'로 설정한다.
+- VSCode의 'format on save' 기능을 활성화해서 파일을 저장할 때마다 formatting을 자동 실행하도록 설정한다.
+- 프로젝트 기간과 팀원들의 숙련도를 고려하여 기본 설정 그대로 사용한다.
+
+### ESLint
+
+- VSCode 확장 프로그램 'ESLint'를 설치하여, React 프로젝트를 만들 때 설치된 ESLint를 사용하도록 설정한다.
+- 개발 중 ESLint가 발생시키는 error를 포함하여 어떤 error도 발생하지 않는 상태로 commit 한다.
+- 프로젝트 기간과 팀원들의 숙련도를 고려하여 추가 규칙 없이 기본 설정 그대로 사용한다.
+
 ## 이름 규칙
 
 - 파일 이름은 kebab case를 따른다. (e.g. `items-page.jsx`)
 - Component 이름은 pascal case를 따른다. (e.g. `ItemsPage`)
 - 변수 및 함수 이름은 camel case를 따른다. (e.g. `items`, `itemsList`, `getItems()`)
 - 이름을 축약하지 않는다. (e.g. ❌ `nextBtn` -> ✅ `nextButton`)
-
-## 폴더 구조
-
-```
-src
-ㄴ api # 공통
-ㄴ assets # svg, png
-ㄴ components # 공통 컴포넌트
-ㄴ features # 기능
-  ㄴ feature1
-    ㄴ api
-    ㄴ components # 특정 기능과 관련된 component (공통적으로 사용되지 않지만 유지보수를 위해 분리한 경우)
-  ㄴ feature2
-    ㄴ api
-    ㄴ components
-ㄴ hooks # custom hooks
-ㄴ layouts # 틀
-ㄴ pages # 페이지
-ㄴ styles # 전역 style (CSS 파일)
-ㄴ utils # 재사용 함수
-ㄴ app.jsx
-ㄴ main.jsx
-```
 
 ## Commit message 규칙
 
