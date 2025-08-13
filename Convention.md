@@ -3,6 +3,7 @@
 - 파일 이름은 kebab case를 따른다. (e.g. `items-page.jsx`)
 - Component 이름은 pascal case를 따른다. (e.g. `ItemsPage`)
 - 변수 및 함수 이름은 camel case를 따른다. (e.g. `items`, `itemsList`, `getItems()`)
+- 이름을 축약하지 않는다. (e.g. ❌ `nextBtn` -> ✅ `nextButton`)
 
 ## 폴더 구조
 
@@ -14,7 +15,7 @@ src
 ㄴ features # 기능
   ㄴ feature1
     ㄴ api
-    ㄴ components
+    ㄴ components # 특정 기능과 관련된 component (공통적으로 사용되지 않지만 유지보수를 위해 분리한 경우)
   ㄴ feature2
     ㄴ api
     ㄴ components
