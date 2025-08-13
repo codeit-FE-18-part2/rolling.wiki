@@ -27,10 +27,21 @@
 2. `upstream:develop` branch의 최신 commit에서 `feature/#{issue}` branch 생성
 3. `feature/#{issue}` branch에서 개발 진행
 4. 개발이 완료되면 `origin:feature/#{issue}`로 push
-5. Upstream repository에서 PR 생성 
-  - Merge 방향이 `{username}:feature/#{issue}` -> `codeit-FE-18-part2:develop` 인지 확인
-  - 예시<br>
-    <img width="700" alt="image" src="https://github.com/user-attachments/assets/13b6b961-edeb-4203-9220-7603d0e0ed7f" />
-6. 코드 리뷰 후 merge
 
-## 
+## 코드 리뷰
+
+- PR 생성 시, merge 방향을 자기 자신의 repository(`origin`)에서 팀 repository(`upstream`)으로 향하도록 설정한다.
+  <img width="700" alt="image" src="https://github.com/user-attachments/assets/13b6b961-edeb-4203-9220-7603d0e0ed7f" />
+- PR 제목은 `[#issue] 작업 내용` 형식으로 작성한다.
+- PR 본문은 template 형식에 맞게 **bullet list**로 작성한다.
+- PR 생성 후, 오른쪽 sidebar에서 아래와 같이 설정한다.
+  - Reviewers : 모든 팀원들을 reviewer로 추가한다.
+    - `auto-assign` bot에 의해 자동으로 추가되도록 설정되어 있으므로 직접 추가하지 않아도 됨
+  - Assignee : 이 PR을 작업한 사람. 리뷰가 완료되었을 때 **PR은 assignee만 merge 할 수 있다.**
+    - 일반적으로 PR을 생성한 사람(자기 자신)을 설정
+  - Project : _**설정하지 않는다.**_
+    - Project(칸반 보드)에는 issue만 추가한다.
+    - 어차피 issue와 PR이 서로 연결되어 쉽게 찾아갈 수 있기 때문에, PR은 Project에 노출하지 않는다.
+  - Development : 이 PR과 관련된 issu를 연결한다. 
+    - PR을 만들 때 작성한 issue number에 해당하는 issue를 연결한다.
+    - PR이 merge되면 연결된 issue의 상태가 자동으로 완료(Done)로 전환되므로 할 일 관리에 용이
