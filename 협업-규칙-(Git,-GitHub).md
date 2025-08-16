@@ -45,3 +45,17 @@
   - Development : 이 PR과 관련된 issu를 연결한다. 
     - PR을 만들 때 작성한 issue number에 해당하는 issue를 연결한다.
     - PR이 merge되면 연결된 issue의 상태가 자동으로 완료(Done)로 전환되므로 할 일 관리에 용이
+
+## 할 일 및 일정 관리
+
+1. 개발을 시작하기 전에 GitHub issue를 먼저 생성한다.
+  - GitHub repository의 [Issues] 탭에서 만드는 경우,
+    1. issue를 만들고 `Project` 항목에 `Rolling` project를 추가한다.
+    2. Project board로 이동해서 생성한 issue의 상태를 설정한다. 
+      - 바로 개발을 시작하지 않는다면 'To Do'로 설정
+      - 바로 개발을 시작한다면 'In Progress'로 설정
+  - Project board에서 직접 만드는 경우,
+    1. Project board에서 
+2. 해당 issue 번호로 `feature/#ISSUE` 형식의 branch를 만들고 개발한다.
+3. 해당 issue 번호로 `TYPE [#ISSUE] MESSAGE` 형식의 commit message를 작성한다.
+4. PR을 만들면 `Development` 항목에 연관된 issue를 연결한다.
