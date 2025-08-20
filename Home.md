@@ -3,7 +3,11 @@
 - UI : React, styled-components
 - Routing : react-router
 - 상태 관리 : React Context API
-- API 통신 : axios
+- 통신 : axios
+- 배포 : Vercel, GitHub Actions
+- 라이브러리
+  - Kakao SDK (공유하기)
+  - React Quil (Text editor)
 
 ## 폴더 구조
 
