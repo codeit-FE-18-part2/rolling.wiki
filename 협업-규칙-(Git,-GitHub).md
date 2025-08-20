@@ -45,6 +45,10 @@
   - Development : 이 PR과 관련된 issu를 연결한다. 
     - PR을 만들 때 작성한 issue number에 해당하는 issue를 연결한다.
     - PR이 merge되면 연결된 issue의 상태가 자동으로 완료(Done)로 전환되므로 할 일 관리에 용이
+- Comment는 아래와 같이 관리한다.
+  1. 수정이 필요한 comment 1개에 대해 commit 1개로 수정한다.
+  2. 수정 완료 및 commit을 push한 comment는 resolve 버튼을 눌러서 닫는다. (reviewer가 수정이 완료되었음을 알 수 있도록)
+  3. 수정이 필요하지 않은 comment는 resolve 하지 않는다.
 
 ## 할 일 및 일정 관리
 
