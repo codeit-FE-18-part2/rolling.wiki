@@ -7,7 +7,7 @@
 - 배포 : Vercel, GitHub Actions
 - 라이브러리
   - Kakao SDK (공유하기)
-  - [React Quil](https://www.npmjs.com/package/react-quill-new) (Text editor)
+  - [React Quill](https://www.npmjs.com/package/react-quill-new) (Text editor)
 
 ## 폴더 구조
 
