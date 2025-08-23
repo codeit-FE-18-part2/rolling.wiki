@@ -31,4 +31,3 @@ src
 ㄴ utils # 재사용 함수
 ㄴ app.jsx
 ㄴ main.jsx
-```
