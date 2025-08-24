@@ -23,20 +23,15 @@
 
 ### 전체 작업 흐름
 
-1. 개발을 시작하기 전에 GitHub issue 생성
+1. 개발 시작 전에 GitHub issue 생성
 2. `upstream:develop` branch의 최신 commit에서 local에 `feature/#{ISSUE_NUMBER}` 형식의 branch 생성
 3. 생성된 branch에서 개발 시작
-    - `ISSUE_NUMBER`에는 issue 생성 후 부여되는 번호 작성 (e.g. `#10`)
-3. 개발 중 commit 할 때, 해당 issue 번호로 `TYPE [#{ISSUE_NUMBER] MESSAGE` 형식의 commit message 작성
-4. 개발 완료 후 PR을 만들면 `Development` 항목에 연관된 issue를 연결한다.
-
-1. 개발할 작업을 GitHub issue에 생성
-2. `upstream:develop` branch의 최신 commit에서 `feature/#{issue}` branch 생성
-3. `feature/#{issue}` branch에서 개발 진행
-4. 개발이 완료되면 `origin:feature/#{issue}`로 push
-5. `origin:feature/#{issue}`에서 `upstream:develop`으로 PR 생성
-6. 코드 리뷰 및 2개 이상 approve를 받고 병합(merge)
-7. 작업 하던 branch 삭제 (Local의 `feature/#{issue}` 및 `origin:feature/#{issue}`)
+4. 개발 중 commit 할 때, 해당 issue 번호로 `TYPE [#{ISSUE_NUMBER] MESSAGE` 형식의 commit message 작성
+  - `ISSUE_NUMBER`에는 issue 생성 후 부여되는 번호 작성 (e.g. `#10`)
+5. 개발 완료 후 `origin:feature/#{ISSUE_NUMBER}`로 push
+6. 팀 repository에서 `origin:feature/#{ISSUE_NUMBER}` branch를 `upstream:develop` branch로 병합하는 PR 생성
+7. 코드 리뷰 후 2개 이상 approve를 받으면 병합(merge)
+8. 작업 하던 branch 삭제 (Local의 `feature/#{issue}` 및 `origin:feature/#{issue}`)
 
 ## 코드 리뷰
 
