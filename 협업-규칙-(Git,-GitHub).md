@@ -21,12 +21,22 @@
 - `feature/#{issue}` : 기능 개발 및 수정 작업 중인 branch
   - `issue` : GitHub issue를 생성했을 때 매겨지는 번호 (e.g. `feature/#10`)
 
-### 작업 진행 중 branch 사용 흐름
+### 전체 작업 흐름
+
+1. 개발을 시작하기 전에 GitHub issue 생성
+2. `upstream:develop` branch의 최신 commit에서 local에 `feature/#{ISSUE_NUMBER}` 형식의 branch 생성
+3. 생성된 branch에서 개발 시작
+    - `ISSUE_NUMBER`에는 issue 생성 후 부여되는 번호 작성 (e.g. `#10`)
+3. 개발 중 commit 할 때, 해당 issue 번호로 `TYPE [#{ISSUE_NUMBER] MESSAGE` 형식의 commit message 작성
+4. 개발 완료 후 PR을 만들면 `Development` 항목에 연관된 issue를 연결한다.
 
 1. 개발할 작업을 GitHub issue에 생성
 2. `upstream:develop` branch의 최신 commit에서 `feature/#{issue}` branch 생성
 3. `feature/#{issue}` branch에서 개발 진행
 4. 개발이 완료되면 `origin:feature/#{issue}`로 push
+5. `origin:feature/#{issue}`에서 `upstream:develop`으로 PR 생성
+6. 코드 리뷰 및 2개 이상 approve를 받고 병합(merge)
+7. 작업 하던 branch 삭제 (Local의 `feature/#{issue}` 및 `origin:feature/#{issue}`)
 
 ## 코드 리뷰
 
@@ -49,17 +59,3 @@
   1. 수정이 필요한 comment 1개에 대해 commit 1개로 수정한다.
   2. 수정 완료 및 commit을 push한 comment는 resolve 버튼을 눌러서 닫는다. (reviewer가 수정이 완료되었음을 알 수 있도록)
   3. 수정이 필요하지 않은 comment는 resolve 하지 않는다.
-
-## 할 일 및 일정 관리
-
-1. 개발을 시작하기 전에 GitHub issue를 먼저 생성한다.
-  - GitHub repository의 [Issues] 탭에서 만드는 경우,
-    1. issue를 만들고 `Project` 항목에 `Rolling` project를 추가한다.
-    2. Project board로 이동해서 생성한 issue의 상태를 설정한다. 
-      - 바로 개발을 시작하지 않는다면 'To Do'로 설정
-      - 바로 개발을 시작한다면 'In Progress'로 설정
-  - Project board에서 직접 만드는 경우,
-    1. Project board에서 
-2. 해당 issue 번호로 `feature/#ISSUE` 형식의 branch를 만들고 개발한다.
-3. 해당 issue 번호로 `TYPE [#ISSUE] MESSAGE` 형식의 commit message를 작성한다.
-4. PR을 만들면 `Development` 항목에 연관된 issue를 연결한다.
